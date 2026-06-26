@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProfileForge — User Profile Card Generator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="site-header">
+    <div class="header-inner">
+        <div class="logo">
+            <div class="logo-mark">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="10" r="3"/><path d="M6 21c0-3.314 2.686-6 6-6s6 2.686 6 6"/></svg>
+            </div>
+            <span>Profile<strong>Forge</strong></span>
+        </div>
+        <nav class="header-nav">
+            <a href="#how-it-works">How it works</a>
+            <a href="#compare">Compare</a>
+            <button class="btn-header" onclick="document.getElementById('step-1').scrollIntoView({behavior:'smooth'})">Create Card →</button>
+        </nav>
+    </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+    <div class="hero-eyebrow">✦ Free · No login · Instant</div>
+    <h1 class="hero-title">Turn your details into a<br><em>stunning profile card</em></h1>
+    <p class="hero-sub">Fill in your info, upload a photo, and get a shareable profile card in seconds. No design skills needed.</p>
+    <button class="btn-hero" onclick="document.getElementById('form-section').scrollIntoView({behavior:'smooth'})">
+        Start Building Your Card
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </button>
+    <div class="hero-stats">
+        <div class="stat"><span class="stat-n">3</span><span class="stat-l">Simple steps</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-n">5MB</span><span class="stat-l">Max image size</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-n">100%</span><span class="stat-l">Private & local</span></div>
+    </div>
+</section>
+
+<!-- ===== HOW IT WORKS ===== -->
+<section class="how-section" id="how-it-works">
+    <div class="section-label">Process</div>
+    <h2 class="section-title">How it works</h2>
+    <div class="steps-row">
+        <div class="step-item">
+            <div class="step-num">01</div>
+            <div class="step-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <h3>Enter your details</h3>
+            <p>Name, title, bio, location, email, website and social links.</p>
+        </div>
+        <div class="step-connector"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+        <div class="step-item">
+            <div class="step-num">02</div>
+            <div class="step-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+            </div>
+            <h3>Upload your photo</h3>
+            <p>Upload directly from your device — it converts instantly to a secure data URL.</p>
+        </div>
+        <div class="step-connector"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+        <div class="step-item">
+            <div class="step-num">03</div>
+            <div class="step-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="10" r="3"/><path d="M6 21c0-3.314 2.686-6 6-6s6 2.686 6 6"/></svg>
+            </div>
+            <h3>Get your card</h3>
+            <p>A formatted, beautiful profile card is generated instantly. Download or share it.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ===== COMPARE SECTION ===== -->
+<section class="compare-section" id="compare">
+    <div class="section-label">Why ProfileForge</div>
+    <h2 class="section-title">How others handle profiles<br>vs. how we do it</h2>
+    <div class="compare-grid">
+        <div class="compare-card compare-others">
+            <div class="compare-tag compare-tag-others">Other platforms</div>
+            <ul class="compare-list">
+                <li class="bad"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg> Require account creation & login</li>
+                <li class="bad"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg> Store your photo on their servers</li>
+                <li class="bad"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg> Rigid, non-customisable templates</li>
+                <li class="bad"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg> Ads & upsells everywhere</li>
+                <li class="bad"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg> Image URL required (no direct upload)</li>
+            </ul>
+        </div>
+        <div class="compare-vs">VS</div>
+        <div class="compare-card compare-ours">
+            <div class="compare-tag compare-tag-ours">ProfileForge ✦</div>
+            <ul class="compare-list">
+                <li class="good"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Zero account needed — start instantly</li>
+                <li class="good"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Photo stays local — converted to data URL</li>
+                <li class="good"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Guided 3-step multi-step form</li>
+                <li class="good"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Completely free, no ads</li>
+                <li class="good"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Direct photo upload OR image URL</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- ===== FORM SECTION ===== -->
+<section class="form-section" id="form-section">
+    <div class="form-container">
+
+        <!-- Progress Bar -->
+        <div class="progress-wrap">
+            <div class="progress-steps">
+                <div class="prog-step active" id="prog-1">
+                    <div class="prog-dot"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+                    <span>Your Info</span>
+                </div>
+                <div class="prog-line" id="prog-line-1"></div>
+                <div class="prog-step" id="prog-2">
+                    <div class="prog-dot"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+                    <span>Social & Skills</span>
+                </div>
+                <div class="prog-line" id="prog-line-2"></div>
+                <div class="prog-step" id="prog-3">
+                    <div class="prog-dot"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></div>
+                    <span>Photo</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="form-card">
+
+            <!-- STEP 1: Basic Info -->
+            <div class="form-step active" id="step-1">
+                <div class="step-header">
+                    <div class="step-badge">Step 1 of 3</div>
+                    <h2>Tell us about yourself</h2>
+                    <p>Start with the basics — your name, role, and a short bio.</p>
+                </div>
+                <div class="field-grid">
+                    <div class="field-group field-full">
+                        <label for="name">Full Name <span class="req">*</span></label>
+                        <input type="text" id="name" name="name" placeholder="e.g. Alex Johnson" maxlength="60" required>
+                        <div class="field-error" id="name-error">Please enter your name</div>
+                    </div>
+                    <div class="field-group">
+                        <label for="title">Job Title / Role</label>
+                        <input type="text" id="title" name="title" placeholder="e.g. Frontend Developer" maxlength="60">
+                    </div>
+                    <div class="field-group">
+                        <label for="location">Location</label>
+                        <div class="input-icon-wrap">
+                            <svg class="input-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <input type="text" id="location" name="location" placeholder="e.g. New York, USA" maxlength="60">
+                        </div>
+                    </div>
+                    <div class="field-group">
+                        <label for="email">Email Address</label>
+                        <div class="input-icon-wrap">
+                            <svg class="input-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            <input type="email" id="email" name="email" placeholder="alex@example.com" maxlength="80">
+                        </div>
+                    </div>
+                    <div class="field-group field-full">
+                        <label for="website">Website / Portfolio URL</label>
+                        <div class="input-icon-wrap">
+                            <svg class="input-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                            <input type="url" id="website" name="website" placeholder="https://yoursite.com" maxlength="120">
+                        </div>
+                    </div>
+                    <div class="field-group field-full">
+                        <label for="bio">Short Bio</label>
+                        <textarea id="bio" name="bio" rows="3" placeholder="Write 1–2 sentences about yourself, your passion, and what you build..." maxlength="280"></textarea>
+                        <div class="char-hint"><span id="bio-count">0</span> / 280</div>
+                    </div>
+                </div>
+                <div class="step-actions">
+                    <button class="btn-next" onclick="goToStep(2)">Continue to Social & Skills <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+                </div>
+            </div>
+
+            <!-- STEP 2: Social & Skills -->
+            <div class="form-step" id="step-2">
+                <div class="step-header">
+                    <div class="step-badge">Step 2 of 3</div>
+                    <h2>Social links & skills</h2>
+                    <p>Add your social handles and what you're good at.</p>
+                </div>
+                <div class="field-grid">
+                    <div class="field-group">
+                        <label for="github">GitHub Username</label>
+                        <div class="input-icon-wrap">
+                            <svg class="input-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                            <input type="text" id="github" name="github" placeholder="username (no @)" maxlength="40">
+                        </div>
+                    </div>
+                    <div class="field-group">
+                        <label for="linkedin">LinkedIn Username</label>
+                        <div class="input-icon-wrap">
+                            <svg class="input-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                            <input type="text" id="linkedin" name="linkedin" placeholder="username (no @)" maxlength="40">
+                        </div>
+                    </div>
+                    <div class="field-group">
+                        <label for="twitter">Twitter / X Username</label>
+                        <div class="input-icon-wrap">
+                            <svg class="input-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+                            <input type="text" id="twitter" name="twitter" placeholder="username (no @)" maxlength="40">
+                        </div>
+                    </div>
+                    <div class="field-group field-full">
+                        <label for="skills">Skills / Technologies</label>
+                        <input type="text" id="skills" name="skills" placeholder="e.g. Python, React, Figma, SQL (comma-separated)" maxlength="200">
+                        <div class="field-hint">Separate each skill with a comma</div>
+                    </div>
+                </div>
+                <div class="step-actions">
+                    <button class="btn-back" onclick="goToStep(1)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg> Back</button>
+                    <button class="btn-next" onclick="goToStep(3)">Add Your Photo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+                </div>
+            </div>
+
+            <!-- STEP 3: Photo Upload -->
+            <div class="form-step" id="step-3">
+                <div class="step-header">
+                    <div class="step-badge">Step 3 of 3</div>
+                    <h2>Upload your photo</h2>
+                    <p>A great photo makes your card stand out. Upload directly — your image never leaves your device.</p>
+                </div>
+
+                <!-- Upload Zone -->
+                <div class="upload-zone" id="upload-zone">
+                    <div class="upload-preview-wrap" id="preview-wrap" style="display:none">
+                        <img id="image-preview" src="" alt="Preview">
+                        <button class="remove-photo" onclick="removePhoto()">✕ Remove</button>
+                    </div>
+                    <div class="upload-placeholder" id="upload-placeholder">
+                        <div class="upload-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+                        </div>
+                        <p class="upload-title">Drag & drop your photo here</p>
+                        <p class="upload-sub">or click to browse — JPG, PNG, WEBP up to 5MB</p>
+                        <button class="btn-browse" type="button" onclick="document.getElementById('image-file').click()">Browse Files</button>
+                    </div>
+                    <input type="file" id="image-file" name="image_file" accept="image/*" style="display:none" onchange="handleFileSelect(this)">
+                </div>
+
+                <!-- Privacy Note -->
+                <div class="privacy-note">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    Your photo is converted to a data URL locally. It is <strong>never uploaded to any server</strong> or stored externally.
+                </div>
+
+                <!-- OR divider -->
+                <div class="or-divider"><span>OR</span></div>
+
+                <div class="field-group field-full">
+                    <label for="image_url">Paste an image URL instead</label>
+                    <div class="input-icon-wrap">
+                        <svg class="input-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+                        <input type="url" id="image_url" name="image_url" placeholder="https://example.com/your-photo.jpg">
+                    </div>
+                </div>
+
+                <div class="step-actions">
+                    <button class="btn-back" onclick="goToStep(2)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg> Back</button>
+                    <button class="btn-generate" id="generate-btn" onclick="generateCard()">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                        Generate My Card
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== CARD RESULT ===== -->
+<section class="result-section" id="result-section" style="display:none">
+    <div class="result-inner">
+        <div class="result-header">
+            <div class="success-badge">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                Card Generated!
+            </div>
+            <h2>Here's your profile card</h2>
+            <p>Download it, copy the link, or create a new one.</p>
+        </div>
+
+        <div class="card-stage">
+            <!-- PROFILE CARD -->
+            <div class="profile-card" id="profile-card">
+                <div class="card-bg-blur"></div>
+
+                <div class="card-top">
+                    <div class="avatar-ring">
+                        <div class="avatar" id="card-avatar">
+                            <img id="card-img" src="" alt="" style="display:none">
+                            <span id="card-initials"></span>
+                        </div>
+                    </div>
+                    <div class="card-identity">
+                        <h3 id="card-name"></h3>
+                        <p id="card-title" class="card-title-role"></p>
+                        <p id="card-location" class="card-location"></p>
+                    </div>
+                </div>
+
+                <p id="card-bio" class="card-bio"></p>
+
+                <div id="card-skills-wrap" class="card-skills-wrap">
+                    <div id="card-skills" class="card-skills"></div>
+                </div>
+
+                <div class="card-divider"></div>
+
+                <div class="card-links" id="card-links"></div>
+
+                <div class="card-footer">
+                    <span class="card-footer-brand">ProfileForge</span>
+                    <span class="card-footer-dot">·</span>
+                    <span class="card-footer-sub">profile card</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="result-actions">
+            <button class="btn-download" onclick="downloadCard()">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                Download Card
+            </button>
+            <button class="btn-new" onclick="resetForm()">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 .49-3.63"/></svg>
+                Create New Card
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+    <div class="footer-inner">
+        <div class="logo logo-footer">
+            <div class="logo-mark"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="10" r="3"/><path d="M6 21c0-3.314 2.686-6 6-6s6 2.686 6 6"/></svg></div>
+            <span>Profile<strong>Forge</strong></span>
+        </div>
+        <p class="footer-copy">Built with Python Flask · Your data never leaves your browser</p>
+    </div>
+</footer>
+
+<script src="/static/js/app.js"></script>
+</body>
+</html>
